@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Programming Survey Form</title>
+      <link rel="preconnect" href="https://googleapis.com"/>
+      <link rel="preconnect" href="https://gstatic.com" crossorigin/>
+      <link 
+      href="https://googleapis.com" 
+      rel="stylesheet"/>
+      <link rel="stylesheet" href="style.css"/>
+    </head>
+<body>
+  <main class="container">
+    <header class="form-header">
+<h1 id="title">Programming Survey Form</h1>
+<p id="description">Thank you for taking the time to help us improve our platform.</p>
+</header>
+<form id="survey-form">
+<!--Name (Requirements 4, 10, 11)-->
+<div class="form-group">
+<label id="name-label" for="name">Name</label>
+<input id="name" type="text" placeholder="Enter your full name"
+required/>
+</div>
+<!--Email (Requirements 5, 6, 10, 11)-->
+<div class="form-group">
+<label id="email-label" for="email">Email</label> 
+<input id="email" type="email" placeholder="Enter your email address"
+required/>
+</div>
+<!-- Number (Requirements 7, 8, 10, 11) -->
+<div class="form-group">
+<label id="number-label" for="number">
+    Age <span class="optional">(optional)</span>
+</label>
+<input id="number" type="number" min="10" max="120" placeholder="Enter your age"/>
+</div>
+<!--Dropdown (Requirements 12)-->
+<div class="form-group">
+<label for="dropdown">Which option best describes your current role?</label>
+<select id="dropdown" required>
+<option value="" disabled selected>Select current role</option>
+<option value="student">Student</option>
+<option value="full-time-job">Full Time Job</option>
+<option value="other">Other</option>
+</select>
+</div>
+<!--Radio (Requirement 13)-->
+<fieldset class="form-group">
+<legend>Would you recommend our platform to a friend?</legend>
+<label class="choice-label">
+  <input type="radio" name="recommend" value="definitely" checked/>Definitely
+  </label>
+  <label class="choice-label">
+    <input type="radio" name="recommend" value="maybe"/>Maybe
+    </label>
+    </fieldset>
+    <!-- Checkboxes (Requirement 14)-->
+    <fieldset class="form-group">
+    <legend>What would you like to see improved?</legend>
+    <label class="choice-label">
+      <input type="checkbox" value="front-end"/>Front-end Projects
+      </label>
+      <label class="choice-label">
+        <input type="checkbox" value="back-end"/>Back-end Projects
+        </label>
+        </fieldset>
+        <!--Textarea (Requirement 15)-->
+        <fieldset class="form-group">
+          <legend>Any comments or suggestions?</legend>
+       <textarea id="comments" rows="4" placeholder="Enter your comment here..."></textarea>
+       </fieldset>
+        <!--Submit (Requirement 16)-->
+        <button id="submit" type="submit">Submit</button>
+        </form>
+        </main>
+</body>
+</html>
